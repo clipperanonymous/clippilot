@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>ClipPilot - finishing TikTok login</title>
+<style>body{font-family:system-ui,sans-serif;max-width:32rem;margin:3rem auto;padding:0 1rem;line-height:1.6}</style>
+</head>
+<body>
+<h1>Finishing TikTok login</h1>
+<p id="msg">Returning you to ClipPilot on this computer…</p>
+<p><a id="go" href="http://localhost:3000/">Open ClipPilot</a></p>
+<noscript><p>JavaScript is needed to finish the login.</p></noscript>
+<script>
+  // The destination is fixed; only TikTok's query string is passed along.
+  if (location.search) {
+    var target = 'http://localhost:3000/oauth/tiktok/callback' + location.search;
+    document.getElementById('go').href = target;
+    location.replace(target);
+  } else {
+    document.getElementById('msg').textContent = 'There is no login to finish. Start from the Accounts page in ClipPilot.';
+  }
+</script>
+</body>
+</html>

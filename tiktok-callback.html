@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
-<title>ClipPilot - finishing TikTok login</title>
+<title>PostPilot - finishing TikTok login</title>
 <style>body{font-family:system-ui,sans-serif;max-width:32rem;margin:3rem auto;padding:0 1rem;line-height:1.6}</style>
 </head>
 <body>
 <h1>Finishing TikTok login</h1>
-<p id="msg">Returning you to ClipPilot on this computer…</p>
-<p><a id="go" href="http://localhost:3000/">Open ClipPilot</a></p>
+<p id="msg">Returning you to PostPilot on this computer…</p>
+<p><a id="go" href="http://localhost:3000/">Open PostPilot</a></p>
 <noscript><p>JavaScript is needed to finish the login.</p></noscript>
 <script>
   // The destination is fixed; only TikTok's query string is passed along.
@@ -20,7 +20,7 @@
     document.getElementById('go').href = target;
     location.replace(target);
   } else {
-    document.getElementById('msg').textContent = 'There is no login to finish. Start from the Accounts page in ClipPilot.';
+    document.getElementById('msg').textContent = 'There is no login to finish. Start from the Accounts page in PostPilot.';
   }
 </script>
 </body>
